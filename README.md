@@ -1,16 +1,27 @@
-## Hi there 👋
+# Mahtab Faramarzpour
 
-<!--
-**MahtabFaramarzpour/MahtabFaramarzpour** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Water resources engineer and researcher. PhD in Water Engineering (Hydraulic Structures), Islamic Azad University, Science and Research Branch, Tehran (2025).
 
-Here are some ideas to get you started:
+I am looking for a postdoctoral position in hydrology and climate-adaptive water resources management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+
+- Groundwater–surface water interaction
+- SWAT–MODFLOW modelling under climate change
+- Drought indices and forecasting
+- Machine learning for hydrology (ANN, ANFIS, hybrid and PSO-optimised models)
+- Agricultural water management and dam structures
+- Remote sensing and GIS
+
+## Tools
+
+SWAT · MODFLOW (GMS) · WEAP · GeoStudio · ArcGIS / QGIS · Python (NumPy, Pandas, scikit-learn) · MATLAB · R
+
+## Selected publications
+
+- Applied Water Science (2024)
+- Journal of Ecohydrology (2023)
+- Alexandria Engineering Journal (2021)
+- Book chapter, Springer Nature (2022)
+
+Full list with DOIs: coming soon on my personal website.
